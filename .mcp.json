@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "dart": {
+      "type": "local",
+      "command": "dart",
+      "args": [
+        "mcp-server",
+        "--enable",
+        "flutter_app_lifecycle"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "game-design@awesome-copilot": true,
+    "mobile-canvas@awesome-copilot": true
+  }
+}
