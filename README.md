@@ -42,6 +42,8 @@ build dependencies.
 
 Download the latest Android APK from
 [GitHub Releases](https://github.com/Kadhiravan06/pocket-dungeon/releases/latest).
+This first `0.1.0` release is an early playable MVP; combat balance and full
+run lengths still need more playtesting.
 The APK is built in release mode but currently uses Android's debug signing
 configuration. It is suitable for direct testing/sideloading, not Play Store
 distribution; future APK updates must use the same signing key.
